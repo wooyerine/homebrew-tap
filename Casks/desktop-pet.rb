@@ -1,6 +1,6 @@
 cask "desktop-pet" do
-  version "2.4.0"
-  sha256 "b7bf7e3516836ef81ff043c87075dd80a0c352a76cce5514a50f82224b777f1a"
+  version "2.5.0"
+  sha256 "c16233f532e68713d8bfe8087703c9179f3d8b600a577ebcafa839a23a518c1e"
 
   url "https://github.com/wooyerine/desktop-pet/releases/download/v#{version}/desktop-pet-#{version}-arm64.dmg"
   name "Desktop Pet"
