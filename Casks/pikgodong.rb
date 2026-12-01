@@ -1,6 +1,6 @@
 cask "pikgodong" do
-  version "2.6.0"
-  sha256 "40ce8c605b1bc95240dcc3b4d3a6a662903d826553d2d02f8cdebd18ef9dc0d2"
+  version "2.7.0"
+  sha256 "2371f3665492524c21961ed46bb560441c22ad725b2f0bff58b7ca153f76933b"
 
   url "https://github.com/wooyerine/pikgodong/releases/download/v#{version}/pikgodong-#{version}-arm64.dmg"
   name "픽고동"
