@@ -1,11 +1,11 @@
-cask "desktop-pet" do
+cask "pikgodong" do
   version "2.6.0"
   sha256 "40ce8c605b1bc95240dcc3b4d3a6a662903d826553d2d02f8cdebd18ef9dc0d2"
 
-  url "https://github.com/wooyerine/desktop-pet/releases/download/v#{version}/pikgodong-#{version}-arm64.dmg"
+  url "https://github.com/wooyerine/pikgodong/releases/download/v#{version}/pikgodong-#{version}-arm64.dmg"
   name "픽고동"
   desc "Pixel desktop pet that works alongside you"
-  homepage "https://github.com/wooyerine/desktop-pet"
+  homepage "https://github.com/wooyerine/pikgodong"
 
   livecheck do
     url :url
